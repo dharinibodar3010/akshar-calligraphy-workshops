@@ -1,0 +1,309 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f6f1;
+  color: #26352d;
+}
+
+a {
+  text-decoration: none;
+}
+
+.navbar {
+  background: #1f4d3a;
+  padding: 18px 30px;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  font-size: 15px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.hero {
+  background: #e8eee7;
+  text-align: center;
+  padding: 55px 20px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+.subtitle {
+  color: #1f4d3a;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  line-height: 1.7;
+}
+
+.section-title {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.workshop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.workshop-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.workshop-type {
+  background: #e8eee7;
+  color: #1f4d3a;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.workshop-card h3 {
+  margin-top: 22px;
+  margin-bottom: 12px;
+  font-size: 21px;
+}
+
+.workshop-date {
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.workshop-price {
+  color: #1f4d3a;
+  font-size: 19px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.workshop-rule {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.workshop-card p {
+  margin-bottom: 12px;
+}
+
+.book-button {
+  display: inline-block;
+  background: #1f4d3a;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  margin-top: 12px;
+}
+
+.book-button:hover {
+  background: #0f3526;
+}
+
+@media (max-width: 768px) {
+  .workshop-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .workshop-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    padding: 15px;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 25px;
+  }
+}
+
+
+/* Responsive Design */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.navbar {
+  width: 100%;
+}
+
+.nav-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.workshop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.workshop-card {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.workshop-card input:not([type="checkbox"]) {
+  width: 100%;
+  max-width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+}
+
+button,
+.book-button {
+  max-width: 100%;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 16px;
+  }
+
+  .workshop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 12px;
+  }
+
+  .workshop-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-container {
+    padding: 12px;
+  }
+
+  .nav-links {
+    width: 100%;
+    gap: 10px;
+    font-size: 14px;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  .workshop-card {
+    padding: 16px;
+  }
+
+  .workshop-card h2 {
+    font-size: 21px;
+  }
+
+  button,
+  .book-button {
+    padding: 10px 14px;
+  }
+}
